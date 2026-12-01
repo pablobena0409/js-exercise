@@ -1,0 +1,24 @@
+{
+  "name": "js-exercise",
+  "version": "1.0.0",
+  "description": "",
+  "main": "helloWorld.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pablobena0409/js-exercise.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/pablobena0409/js-exercise/issues"
+  },
+  "homepage": "https://github.com/pablobena0409/js-exercise#readme",
+  "devDependencies": {
+    "jest": "^30.5.2"
+  }
+}
